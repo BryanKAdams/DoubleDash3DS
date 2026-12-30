@@ -1,6 +1,6 @@
 # Double Dash 3DS guide
 
-This describes the current development installation flow. No public package has been released as of this guide. When a public build is available, use its release notes to confirm compatibility.
+This guide applies to [0.1.0 Alpha](https://github.com/BryanKAdams/DoubleDash3DS/releases/tag/v0.1.0). Download and extract the [Windows Setup ZIP](https://github.com/BryanKAdams/DoubleDash3DS/releases/download/v0.1.0/DoubleDash3DS-Setup-0.1.0-win64.zip). The optional disc-derived HOME artwork is experimental; use the standard artwork first.
 
 ## Preparing a card
 
