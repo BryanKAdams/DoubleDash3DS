@@ -1,6 +1,18 @@
 # Double Dash 3DS guide
 
-This guide applies to [0.1.1 Alpha](https://github.com/BryanKAdams/DoubleDash3DS/releases/tag/v0.1.1). Download and extract the [Windows Setup ZIP](https://github.com/BryanKAdams/DoubleDash3DS/releases/download/v0.1.1/DoubleDash3DS-Setup-0.1.1-win64.zip). The optional disc-derived HOME artwork is experimental; use the standard artwork first.
+[0.1.5 Alpha](https://github.com/BryanKAdams/DoubleDash3DS/releases/tag/v0.1.5) runs on New 3DS, New 3DS XL and New 2DS XL with homebrew support. Download and extract the [Windows Setup ZIP](https://github.com/BryanKAdams/DoubleDash3DS/releases/download/v0.1.5/DoubleDash3DS-Setup-0.1.5-win64.zip). The optional HOME artwork uses your disc. Try the standard artwork first.
+
+## Updating
+
+> [!WARNING]
+> **Cancel any prompt to replace Melee.** Earlier Double Dash builds through 0.1.2 used `000400000F4D4500`, the same ID as Melee. Leave Melee installed. The Double Dash 0.1.5 CIA must show `000400000F6DDA00`.
+
+Back up your card and keep the existing `/3ds/mkdd/` folder. Setup preserves race records, ghosts and settings. The player reads the same folder with both launch methods.
+
+- **From 0.1.0 or 0.1.1**, the new ID installs a separate HOME Menu entry. An older icon may remain. Check the ID before launching. You do not need to remove another title.
+- **From 0.1.3 or 0.1.4**, the new CIA updates the Double Dash entry in place.
+- **For the new sounds**, run 0.1.5 Setup again and use its player. Install the new CIA before starting from HOME. Players from 0.1.3 and 0.1.4 reject the new sound bank.
+- **To keep an older data pack**, install the [standalone CIA](https://github.com/BryanKAdams/DoubleDash3DS/releases/download/v0.1.5/DoubleDash3DS-0.1.5.cia) on your already prepared card. Horns and rollover audio need the new pack. For Homebrew Launcher or personalized artwork, run Setup.
 
 ## Preparing a card
 
@@ -10,25 +22,30 @@ This guide applies to [0.1.1 Alpha](https://github.com/BryanKAdams/DoubleDash3DS
 4. Run preparation and wait for verification. The prepared card has a `3ds/mkdd/` folder with the game's private `data.mkdd` bundle, and `cias/mkdd.cia` for HOME Menu installation. Do not share these prepared files.
 5. Safely eject the card. Launch the homebrew executable through the Homebrew Launcher or install the CIA with your existing title manager.
 
-For updates, preserve the existing `3ds/mkdd/` folder and backups. Setup retains race records, ghosts and settings. If updating from 0.1.0, the compatible resource pack is unchanged: download the [standalone 0.1.1 CIA](https://github.com/BryanKAdams/DoubleDash3DS/releases/download/v0.1.1/DoubleDash3DS-0.1.1.cia), install over the existing title and keep `data.mkdd`. Use Setup to update Homebrew Launcher builds or locally personalized HOME artwork. Existing gold medals grant the associated unlocks; prior unlocked menu access alone does not.
+## Choosing a team
 
-Driver selection is now three steps: choose your first driver, then partner, then compatible unlocked kart. Tap a portrait or use directional controls and A. B returns one step; SELECT cycles available engine classes. On the Grand Prix cup screen, SELECT chooses All-Cup Tour after unlocking it.
+Choose your driver, partner and a compatible kart. Tap a portrait or use the D-pad and A. B returns one step. Select cycles engine classes where available. Earn gold in the 150cc Special Cup to unlock the All-Cup Tour, then press Select on the Grand Prix cup screen to choose it.
 
 ## Controls
 
 | Action | Default input |
 |---|---|
-| Title and menu | D-pad selects, A confirms, B returns; Select opens settings |
-| Steering | Circle Pad or Left/Right |
+| Menus | D-pad selects, A confirms, B returns |
+| Settings | Select at the title screen |
+| Steer | Circle Pad or Left/Right |
 | Accelerate | A |
-| Brake/reverse | B |
-| Drift | Hold L or R |
-| Use item | X or ZL |
-| Swap drivers | Y or ZR |
-| Pause / resume | Start |
+| Brake or reverse | B |
+| Drift | Hold R while turning sharply |
+| Use an item | L or X. Hold D-pad Up or Down to aim. |
+| Honk | Tap L or X with an empty rear slot and no active roulette |
+| Swap drivers | Y |
+| Rear view | Tap and release D-pad Up without using an item |
+| Pause or resume | Start |
 | Close app | Start + Select |
 
-Menu, roster and touch controls are adapted to the 3DS hardware. Controls can be remapped in Settings.
+ZL duplicates the item button and ZR swaps drivers. Neither is required. Saved button assignments take priority. Open Settings to remap controls.
+
+**Mini-turbo** — Hold A and R while steering into a turn. Keep R held and steer out of the turn and back in twice. Release R at the blue sparks. You can also begin a drift when the tires touch down.
 
 ## Display
 
@@ -36,9 +53,10 @@ Standard is 400 × 240. Wide is 800 × 240 for a sharper flat image. On a stereo
 
 ## Troubleshooting
 
-- No startup or missing data: verify disc region, the SD directory and that Setup completed successfully.
-- Lower frame rate: switch to Standard and report course, mode, display and whether the 3D slider was raised.
-- Save or ghost problem: copy the existing data to a safe location before updating; report the version and steps without attaching the save.
-- Windows security warning: leave protection enabled and do not run a quarantined file. Report the exact detection and package version.
+- If audio stops working after Setup, confirm you launched the updated player. The old icon may still be present after an update from 0.1.1.
+- If startup fails, check the disc region and card folder, then verify that Setup completed successfully.
+- If performance drops, switch to Standard and record the course, mode, display and 3D slider position.
+- If a record or ghost looks wrong, back it up and report the version and steps. Keep save files private.
+- If Windows reports a security warning, leave protection enabled and keep quarantined files closed. Report the detection and package version.
 
 Use [GitHub issues](https://github.com/BryanKAdams/DoubleDash3DS/issues/new/choose) for reproducible problems.
