@@ -26,3 +26,11 @@ Values are displayed frames per second; simulation maintained approximately 60 H
 - Multiplayer is outside the present single-player implementation.
 
 Report bugs with exact build version, model, region, course, mode, settings and a short reproduction. Do not include private disc data, saves or keys.
+
+
+## 0.1.1 progression validation
+
+- Portable tests cover all original gold/second-place unlock requirements and prior-record migration.
+- Fresh-save Azahar QA validated locked entries, mixed-weight partner selection, kart compatibility and eight unlocked teams.
+- Accelerated QA used 90-frame race checkpoints across each of 16 distinct All-Cup Tour courses, continued beyond round four and reached awards after round sixteen. Checkpoint tests are not full human-played finishes.
+- Exact stock player smoke test started Luigi Circuit twice and exited cleanly; no exact 0.1.1 physical console result is claimed.
