@@ -10,7 +10,7 @@ Bring your own USA GameCube disc.
 [![Bring your own disc](https://img.shields.io/badge/game%20data-Bring%20your%20own%20disc-FF453A?style=for-the-badge)](#what-you-need)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/WD84X5wzyX)
 
-[**Download 0.1.0 Alpha**](https://github.com/BryanKAdams/DoubleDash3DS/releases/tag/v0.1.0) · [Installation guide](docs/GUIDE.md) · [Controls](docs/GUIDE.md#controls) · [Testing](docs/TESTING.md) · [Changes](CHANGELOG.md) · [Issues](https://github.com/BryanKAdams/DoubleDash3DS/issues)
+[**Download 0.1.1 Alpha**](https://github.com/BryanKAdams/DoubleDash3DS/releases/tag/v0.1.1) · [Installation guide](docs/GUIDE.md) · [Controls](docs/GUIDE.md#controls) · [Testing](docs/TESTING.md) · [Changes](CHANGELOG.md) · [Issues](https://github.com/BryanKAdams/DoubleDash3DS/issues)
 
 </div>
 
@@ -36,13 +36,13 @@ Bring your own USA GameCube disc.
 
 ## Development status
 
-The first public alpha is version 0.1.0. All 16 racing courses, four cups, four engine classes including Mirror, Time Trial and six battle arenas are available for testing. Local split-screen, link play and online multiplayer are not implemented.
+The current public alpha is version 0.1.1. Original trophy-based unlock progression is restored, including Special Cup, the 16-race All-Cup Tour, Mirror Mode, characters, karts and battle arenas. The driver/partner/kart selection flow is now sequential. Local split-screen, link play and online multiplayer are not implemented.
 
 Automated gameplay and physical diagnostic tests are encouraging, but original-game behavior, demanding scenes, manual playtesting and installation details remain under review. See [testing and limitations](docs/TESTING.md). A finished link or emulator test is not a promise of full game parity.
 
 ## Downloads
 
-Download the **[Windows Setup ZIP](https://github.com/BryanKAdams/DoubleDash3DS/releases/download/v0.1.0/DoubleDash3DS-Setup-0.1.0-win64.zip)** (25.4 MB), extract the archive, and run `Double Dash Setup.exe`. See the [release notes and checksum](https://github.com/BryanKAdams/DoubleDash3DS/releases/tag/v0.1.0). Do not download or share prepared disc data or personalized CIA files.
+Download the **[Windows Setup ZIP](https://github.com/BryanKAdams/DoubleDash3DS/releases/download/v0.1.1/DoubleDash3DS-Setup-0.1.1-win64.zip)** (25.6 MB), extract the archive, and run `Double Dash Setup.exe`. See the [release notes and checksum](https://github.com/BryanKAdams/DoubleDash3DS/releases/tag/v0.1.1). Existing 0.1.0 players with a compatible prepared data pack can update using the **[standalone CIA](https://github.com/BryanKAdams/DoubleDash3DS/releases/download/v0.1.1/DoubleDash3DS-0.1.1.cia)**. Back up your SD, install over the existing title and keep `3ds/mkdd/` intact. The CIA alone cannot run without locally prepared game data. Do not download or share prepared disc data or personalized CIA files.
 
 ## Getting help
 
