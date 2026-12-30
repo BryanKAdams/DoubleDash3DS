@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.1.1 Alpha](https://github.com/BryanKAdams/DoubleDash3DS/releases/tag/v0.1.1) - December 29, 2026
+
+- Restored original trophy-based unlocks for characters, karts, cups, Mirror and battle arenas.
+- Guided player driver, partner, and weight-compatible kart selection.
+- Added the complete All-Cup Tour route and distinct Tour medal records; ordinary GP begins at the first course.
+- Migrates prior records without discarding times or trophies; existing ghosts and compatible data.mkdd remain unchanged.
+- Standalone asset-free CIA for existing installations, and updated Setup ZIP for new installations.
+
+Host unlock and migration tests passed. Stock Azahar player smoke test passed; accelerated QA exercised all 16 Tour courses and the awards transition. Full organic Tour completion and exact physical hardware testing remain pending.
+
+
 ## [0.1.0 Alpha](https://github.com/BryanKAdams/DoubleDash3DS/releases/tag/v0.1.0) — December 29, 2026
 
 - Native rendering and versioned SDK integration under development.
