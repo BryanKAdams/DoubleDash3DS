@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased — development alpha 0.1.0
+## [0.1.0 Alpha](https://github.com/BryanKAdams/DoubleDash3DS/releases/tag/v0.1.0) — December 29, 2026
 
 - Native rendering and versioned SDK integration under development.
 - Racing and Time Trial courses, Grand Prix cups and battle arenas available for testing.
@@ -8,7 +8,7 @@
 - Wide output, slider-controlled stereo, pacing settings, remapping and gyro controls.
 - Prepared data bundle and SD-update workflow.
 
-No public release has been approved yet.
+First public pre-release for early testing. The exact package is not yet fully validated on physical hardware. The optional HOME artwork has a known preview discrepancy.
 
 ## Known limitations
 
