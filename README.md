@@ -8,6 +8,7 @@ Bring your own USA GameCube disc.
 [![New 3DS / New 2DS XL](https://img.shields.io/badge/console-New%203DS%20%7C%20New%202DS%20XL-0A84FF?style=for-the-badge)](#what-you-need)
 [![Development alpha](https://img.shields.io/badge/status-development%20alpha-FFB000?style=for-the-badge)](#development-status)
 [![Bring your own disc](https://img.shields.io/badge/game%20data-Bring%20your%20own%20disc-FF453A?style=for-the-badge)](#what-you-need)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/WD84X5wzyX)
 
 [**Download 0.1.0 Alpha**](https://github.com/BryanKAdams/DoubleDash3DS/releases/tag/v0.1.0) · [Installation guide](docs/GUIDE.md) · [Controls](docs/GUIDE.md#controls) · [Testing](docs/TESTING.md) · [Changes](CHANGELOG.md) · [Issues](https://github.com/BryanKAdams/DoubleDash3DS/issues)
 
@@ -44,6 +45,8 @@ Automated gameplay and physical diagnostic tests are encouraging, but original-g
 Download the **[Windows Setup ZIP](https://github.com/BryanKAdams/DoubleDash3DS/releases/download/v0.1.0/DoubleDash3DS-Setup-0.1.0-win64.zip)** (25.4 MB), extract the archive, and run `Double Dash Setup.exe`. See the [release notes and checksum](https://github.com/BryanKAdams/DoubleDash3DS/releases/tag/v0.1.0). Do not download or share prepared disc data or personalized CIA files.
 
 ## Getting help
+
+Join the [Discord community](https://discord.gg/WD84X5wzyX) for testing feedback, support and development updates.
 
 Read the [guide](docs/GUIDE.md) and [known limitations](CHANGELOG.md#known-limitations) first. Search existing issues before opening a report. Include the version, console model, course, game mode, display settings and steps to reproduce. Never attach game dumps, extracted data, saves, keys or personal information.
 
