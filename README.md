@@ -9,12 +9,12 @@ Bring your own USA GameCube disc.
 [![Development alpha](https://img.shields.io/badge/status-development%20alpha-FFB000?style=for-the-badge)](#development-status)
 [![Bring your own disc](https://img.shields.io/badge/game%20data-Bring%20your%20own%20disc-FF453A?style=for-the-badge)](#what-you-need)
 
-[Installation guide](docs/GUIDE.md) · [Controls](docs/GUIDE.md#controls) · [Testing](docs/TESTING.md) · [Changes](CHANGELOG.md) · [Issues](https://github.com/BryanKAdams/DoubleDash3DS/issues)
+[**Download 0.1.0 Alpha**](https://github.com/BryanKAdams/DoubleDash3DS/releases/tag/v0.1.0) · [Installation guide](docs/GUIDE.md) · [Controls](docs/GUIDE.md#controls) · [Testing](docs/TESTING.md) · [Changes](CHANGELOG.md) · [Issues](https://github.com/BryanKAdams/DoubleDash3DS/issues)
 
 </div>
 
 > [!IMPORTANT]
-> This project is currently in development. No public download is available yet. The game player is not open source, and this repository does not include a game image, extracted game files, saves or a prepared SD card.
+> This project is currently in public alpha. It is not a finished 1.0.0 release. The game player is not open source, and this repository does not include a game image, extracted game files, saves or a prepared SD card.
 
 ## Highlights
 
@@ -35,13 +35,13 @@ Bring your own USA GameCube disc.
 
 ## Development status
 
-The current private development build is version 0.1.0. All 16 racing courses, four cups, four engine classes including Mirror, Time Trial and six battle arenas are available for testing. Local split-screen, link play and online multiplayer are not implemented.
+The first public alpha is version 0.1.0. All 16 racing courses, four cups, four engine classes including Mirror, Time Trial and six battle arenas are available for testing. Local split-screen, link play and online multiplayer are not implemented.
 
 Automated gameplay and physical diagnostic tests are encouraging, but original-game behavior, demanding scenes, manual playtesting and installation details remain under review. See [testing and limitations](docs/TESTING.md). A finished link or emulator test is not a promise of full game parity.
 
 ## Downloads
 
-When an approved public build is available, it will be listed on the [Releases page](https://github.com/BryanKAdams/DoubleDash3DS/releases). Do not download or share prepared disc data or personalized CIA files.
+Download the **[Windows Setup ZIP](https://github.com/BryanKAdams/DoubleDash3DS/releases/download/v0.1.0/DoubleDash3DS-Setup-0.1.0-win64.zip)** (25.4 MB), extract the archive, and run `Double Dash Setup.exe`. See the [release notes and checksum](https://github.com/BryanKAdams/DoubleDash3DS/releases/tag/v0.1.0). Do not download or share prepared disc data or personalized CIA files.
 
 ## Getting help
 
