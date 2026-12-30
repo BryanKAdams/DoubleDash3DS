@@ -1,6 +1,6 @@
 # Double Dash 3DS guide
 
-This guide applies to [0.1.0 Alpha](https://github.com/BryanKAdams/DoubleDash3DS/releases/tag/v0.1.0). Download and extract the [Windows Setup ZIP](https://github.com/BryanKAdams/DoubleDash3DS/releases/download/v0.1.0/DoubleDash3DS-Setup-0.1.0-win64.zip). The optional disc-derived HOME artwork is experimental; use the standard artwork first.
+This guide applies to [0.1.1 Alpha](https://github.com/BryanKAdams/DoubleDash3DS/releases/tag/v0.1.1). Download and extract the [Windows Setup ZIP](https://github.com/BryanKAdams/DoubleDash3DS/releases/download/v0.1.1/DoubleDash3DS-Setup-0.1.1-win64.zip). The optional disc-derived HOME artwork is experimental; use the standard artwork first.
 
 ## Preparing a card
 
@@ -10,7 +10,9 @@ This guide applies to [0.1.0 Alpha](https://github.com/BryanKAdams/DoubleDash3DS
 4. Run preparation and wait for verification. The prepared card has a `3ds/mkdd/` folder with the game's private `data.mkdd` bundle, and `cias/mkdd.cia` for HOME Menu installation. Do not share these prepared files.
 5. Safely eject the card. Launch the homebrew executable through the Homebrew Launcher or install the CIA with your existing title manager.
 
-For updates, preserve the existing `3ds/mkdd/` folder and backups. Setup is designed to retain race records, ghosts and settings. Use the matching Setup and player package; an older resource pack may not be compatible.
+For updates, preserve the existing `3ds/mkdd/` folder and backups. Setup retains race records, ghosts and settings. If updating from 0.1.0, the compatible resource pack is unchanged: download the [standalone 0.1.1 CIA](https://github.com/BryanKAdams/DoubleDash3DS/releases/download/v0.1.1/DoubleDash3DS-0.1.1.cia), install over the existing title and keep `data.mkdd`. Use Setup to update Homebrew Launcher builds or locally personalized HOME artwork. Existing gold medals grant the associated unlocks; prior unlocked menu access alone does not.
+
+Driver selection is now three steps: choose your first driver, then partner, then compatible unlocked kart. Tap a portrait or use directional controls and A. B returns one step; SELECT cycles available engine classes. On the Grand Prix cup screen, SELECT chooses All-Cup Tour after unlocking it.
 
 ## Controls
 
